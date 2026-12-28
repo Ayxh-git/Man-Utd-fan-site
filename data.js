@@ -7,12 +7,12 @@
 // Шинэ тоглолт болгоны дараа энэ файлыг шинэчилнэ.
 window.MU_DATA = {
   season: "2026/27",
-  updated: "2026-12-24",
+  updated: "2026-12-28",
   sources: {
     ratings: "Sportsdunia",
     physical: "FotMob (United in Focus, readmanutd)",
     stats: "Sportradar",
-    winProb: "StatsUltra (15 000 улирлын симуляц, 2026-12-23)"
+    winProb: "StatsUltra (15 000 улирлын симуляц, 2026-12-27)"
   },
   matches: [
     {
@@ -415,6 +415,25 @@ window.MU_DATA = {
       ratings: { Lammens: 5.5, Dalot: 7, Mazraoui: 5.5, Maguire: 6.5, Shaw: 6, Mount: 6.5, "Andrey Santos": 5.5, Mbeumo: 6.5, Mainoo: 7, Fernandes: 9.5, Rashford: 6.5, Dorgu: 6, Tielemans: 6.5, Lacey: 6, Cunha: 6 },
       physical: null,
       note: "Фернандеш пенальти болон толгойгоор 2 гоол оруулсан ч Арсеналд 2:3-аар хожигдож, Юнайтед Христмасыг хүснэгтийн хамгийн сүүлд угтана. Статистик: Sky Sports."
+    },
+    {
+      id: "pl-r17-nfo", comp: "PL", round: "17-р тойрог", date: "2026-12-27T16:30:00Z",
+      opponent: "Nottingham Forest", venue: "H", stadium: "Old Trafford",
+      score: { mu: 2, opp: 0 },
+      goals: [
+        { min: "47'", player: "Tielemans" },
+        { min: "51'", player: "Rashford", assist: "Fernandes" }
+      ],
+      oppGoals: [],
+      stats: {
+        mu: { poss: 55, shots: 16, sot: 3, corners: 7, fouls: 9, yellow: 2, red: 0, offsides: 3, saves: 3 },
+        opp: { poss: 45, shots: 13, sot: 4, corners: 2, fouls: 14, yellow: 2, red: 0, offsides: 1, saves: 2 }
+      },
+      lineup: ["Lammens", "Mazraoui", "Maguire", "Shaw", "Dorgu", "Tielemans", "Mainoo", "Mbeumo", "Fernandes", "Mount", "Rashford"],
+      subs: ["Dalot", "Heaven", "Andrey Santos", "Lacey"],
+      ratings: { Lammens: 7, Mazraoui: 7, Maguire: 7.5, Shaw: 6.5, Dorgu: 7, Tielemans: 8, Mainoo: 7, Mbeumo: 7, Fernandes: 9, Mount: 6.5, Rashford: 8, Dalot: 6.5, Heaven: 6, "Andrey Santos": 6.5, Lacey: 6 },
+      physical: null,
+      note: "Тиелеманс, Рашфорд 4 минутын зайтай гоол оруулж, Юнайтед доод гурваас гарав; Рашфорд 2 жил гаруйн дараа Юнайтедад анхны гоолоо оруулав. Статистик: Sky Sports."
     }
   ],
   history: {
@@ -433,12 +452,12 @@ window.MU_DATA = {
       { name: "Ruben Amorim", role: "", from: "2024-11", to: "2026-01", p: 66, w: 26, d: 19, l: 21 },
       { name: "Darren Fletcher", role: "түр", from: "2026-01", to: "2026-01", p: 2, w: 0, d: 1, l: 1 },
       { name: "Michael Carrick", role: "", from: "2026-01", to: "2026-11", p: 32, w: 15, d: 8, l: 9 },
-      { name: "Mauricio Pochettino", role: "одоогийн", from: "2026-11", to: null, p: 8, w: 1, d: 2, l: 5 }
+      { name: "Mauricio Pochettino", role: "одоогийн", from: "2026-11", to: null, p: 9, w: 2, d: 2, l: 5 }
     ],
     playersNote: "2013/14 улирлаас хойш, бүх албан ёсны тэмцээнд, зөвхөн Man United-д оруулсан. Оновчтой дамжуулалтын тоо эх сурвалжаас хамааран зөрдөг (жишээ нь Мартиал 43–55).",
     players: [
-      { name: "Marcus Rashford", years: "2016–", g: 138, a: 81, src: "manutd.com / United in Focus; + 2026-12-13-нд Crystal Palace-ын эсрэг 1, 2026-12-20-нд Arsenal-ын эсрэг 1 дамжуулалт" },
-      { name: "Bruno Fernandes", years: "2020–", g: 117, a: 108, src: "2025/26-ны эцэст 106 гоол, 104 дамжуулалт (beIN, ANI) + 2026/27-д 11 гоол, 4 дамжуулалт (2026-12-20 хүртэл)" },
+      { name: "Marcus Rashford", years: "2016–", g: 139, a: 81, src: "manutd.com / United in Focus; + 2026-12-13-нд Crystal Palace-ын эсрэг 1, 2026-12-20-нд Arsenal-ын эсрэг 1 дамжуулалт; 2026-12-27-нд Nottingham Forest-ын эсрэг 1 гоол" },
+      { name: "Bruno Fernandes", years: "2020–", g: 117, a: 109, src: "2025/26-ны эцэст 106 гоол, 104 дамжуулалт (beIN, ANI) + 2026/27-д 11 гоол, 5 дамжуулалт (2026-12-27 хүртэл)" },
       { name: "Anthony Martial", years: "2015–2024", g: 90, a: 55, src: "manutd.com (гоол), Goal (дамжуулалт)" },
       { name: "Wayne Rooney", years: "2013–2017 (Фергюсоны дараа)", g: 56, a: null, src: "United in Focus (Фергюсоны дараах 56 гоол); дамжуулалтын нийлбэр олдсонгүй" },
       { name: "Juan Mata", years: "2014–2022", g: 51, a: 47, src: "manutd.com, Reuters" },
@@ -446,17 +465,16 @@ window.MU_DATA = {
       { name: "Romelu Lukaku", years: "2017–2019", g: 42, a: null, src: "The Guardian (гоол)" }
     ]
   },
-  goals: {"updated":"2026-12-24","source":"Sky Sports (PL, 2026-12-21; Chelsea 0:2 Aston Villa орсон), Sportradar (UCL)","comps":[{"key":"PL","name":"Премьер лиг","type":"league","target":"Топ 5-д багтах","cutoff":5,"of":20,"note":"Эхний 5 байр дараагийн улиралд Аваргуудын лигийн эрх авна.","table":[{"rank":1,"team":"Arsenal","p":16,"w":11,"d":4,"l":1,"pts":37},{"rank":2,"team":"Manchester City","p":16,"w":9,"d":4,"l":3,"pts":31},{"rank":3,"team":"Brighton & Hove Albion","p":16,"w":9,"d":3,"l":4,"pts":30},{"rank":4,"team":"Liverpool","p":16,"w":8,"d":5,"l":3,"pts":29},{"rank":5,"team":"Leeds United","p":16,"w":7,"d":6,"l":3,"pts":27},{"rank":6,"team":"Brentford","p":16,"w":6,"d":7,"l":3,"pts":25},{"rank":7,"team":"Aston Villa","p":16,"w":6,"d":7,"l":3,"pts":25},{"rank":8,"team":"Newcastle United","p":16,"w":7,"d":4,"l":5,"pts":25},{"rank":9,"team":"Hull City","p":16,"w":6,"d":6,"l":4,"pts":24},{"rank":10,"team":"Chelsea","p":16,"w":7,"d":2,"l":7,"pts":23},{"rank":11,"team":"AFC Bournemouth","p":16,"w":6,"d":5,"l":5,"pts":23},{"rank":12,"team":"Tottenham Hotspur","p":16,"w":5,"d":5,"l":6,"pts":20},{"rank":13,"team":"Nottingham Forest","p":16,"w":4,"d":6,"l":6,"pts":18},{"rank":14,"team":"Everton","p":16,"w":4,"d":6,"l":6,"pts":18},{"rank":15,"team":"Coventry City","p":16,"w":5,"d":1,"l":10,"pts":16},{"rank":16,"team":"Sunderland","p":16,"w":3,"d":5,"l":8,"pts":14},{"rank":17,"team":"Fulham","p":16,"w":2,"d":7,"l":7,"pts":13},{"rank":18,"team":"Crystal Palace","p":16,"w":3,"d":3,"l":10,"pts":12},{"rank":19,"team":"Ipswich Town","p":16,"w":3,"d":3,"l":10,"pts":12},{"rank":20,"team":"Man United","p":16,"w":2,"d":5,"l":9,"pts":11}]},{"key":"UCL","name":"Аваргуудын лиг","type":"league","target":"Түрүүлэх · лигийн шатанд эхний 24-т багтах","cutoff":24,"top8":8,"of":36,"note":"1–8-р байр шууд 1/8 шигшээд, 9–24-р байр плей-офф шатанд шалгарна, 25–36 хасагдана. Үлдсэн тоглолт: Bayern (г), Villarreal (з).","table":[{"rank":1,"team":"Real Madrid","p":6,"w":6,"d":0,"l":0,"pts":18},{"rank":2,"team":"Barcelona","p":6,"w":5,"d":0,"l":1,"pts":15},{"rank":3,"team":"Paris Saint-Germain","p":6,"w":4,"d":2,"l":0,"pts":14},{"rank":4,"team":"Como","p":6,"w":4,"d":1,"l":1,"pts":13},{"rank":5,"team":"Real Betis","p":6,"w":4,"d":1,"l":1,"pts":13},{"rank":6,"team":"Borussia Dortmund","p":6,"w":4,"d":1,"l":1,"pts":13},{"rank":7,"team":"Liverpool","p":6,"w":4,"d":0,"l":2,"pts":12},{"rank":8,"team":"Sporting CP","p":6,"w":3,"d":2,"l":1,"pts":11},{"rank":9,"team":"Arsenal","p":6,"w":3,"d":2,"l":1,"pts":11},{"rank":10,"team":"Aston Villa","p":6,"w":3,"d":1,"l":2,"pts":10},{"rank":11,"team":"Manchester City","p":6,"w":3,"d":1,"l":2,"pts":10},{"rank":12,"team":"Galatasaray","p":6,"w":3,"d":1,"l":2,"pts":10},{"rank":13,"team":"Inter","p":6,"w":3,"d":0,"l":3,"pts":9},{"rank":14,"team":"FC Porto","p":6,"w":3,"d":0,"l":3,"pts":9},{"rank":15,"team":"Club Brugge","p":6,"w":3,"d":0,"l":3,"pts":9},{"rank":16,"team":"Villarreal","p":6,"w":3,"d":0,"l":3,"pts":9},{"rank":17,"team":"Fenerbahçe","p":6,"w":2,"d":3,"l":1,"pts":9},{"rank":18,"team":"Bayern Munich","p":6,"w":2,"d":2,"l":2,"pts":8},{"rank":19,"team":"Atlético Madrid","p":6,"w":2,"d":2,"l":2,"pts":8},{"rank":20,"team":"Man United","p":6,"w":2,"d":2,"l":2,"pts":8},{"rank":21,"team":"Shakhtar Donetsk","p":6,"w":2,"d":1,"l":3,"pts":7},{"rank":22,"team":"LASK Linz","p":6,"w":2,"d":1,"l":3,"pts":7},{"rank":23,"team":"VfB Stuttgart","p":6,"w":2,"d":1,"l":3,"pts":7},{"rank":24,"team":"Viking","p":6,"w":2,"d":1,"l":3,"pts":7},{"rank":25,"team":"Napoli","p":6,"w":2,"d":1,"l":3,"pts":7},{"rank":26,"team":"RB Leipzig","p":6,"w":2,"d":1,"l":3,"pts":7},{"rank":27,"team":"Lille","p":6,"w":2,"d":1,"l":3,"pts":7},{"rank":28,"team":"Bodø/Glimt","p":6,"w":2,"d":1,"l":3,"pts":7},{"rank":29,"team":"AS Roma","p":6,"w":1,"d":3,"l":2,"pts":6},{"rank":30,"team":"Lens","p":6,"w":2,"d":0,"l":4,"pts":6},{"rank":31,"team":"PSV Eindhoven","p":6,"w":1,"d":2,"l":3,"pts":5},{"rank":32,"team":"Slavia Praha","p":6,"w":1,"d":1,"l":4,"pts":4},{"rank":33,"team":"AEK Athens","p":6,"w":1,"d":1,"l":4,"pts":4},{"rank":34,"team":"Feyenoord","p":6,"w":1,"d":0,"l":5,"pts":3},{"rank":35,"team":"Sabah","p":6,"w":1,"d":0,"l":5,"pts":3},{"rank":36,"team":"Slovan Bratislava","p":6,"w":0,"d":0,"l":6,"pts":0}]},{"key":"FAC","name":"FA Cup","type":"cup","target":"Түрүүлэх","status":"notstarted","stage":"3-р шат","detail":"3-р шатанд Chelsea-тэй зочлон тоглоно (Stamford Bridge, 2027 оны 1-р сарын 10)."},{"key":"EFL","name":"EFL цом","type":"cup","target":"Түрүүлэх","status":"out","stage":"3-р шат","detail":"9-р сарын 16-нд Old Trafford-д Brighton-д 2:3-аар хожигдож хасагдсан (2:0-ээр тэргүүлж байсан)."}]},
-  injuries: {"updated":"2026-12-23","source":"Manchester Evening News (2026-12-23)","list":[{"player":"Sesko","injury":"Шилбэний гэмтэл","ret":"2027 оны 1-р сар"},{"player":"Yoro","injury":"Шөрмөс (hamstring)","ret":"2027 оны 1-р сар"},{"player":"Baleba","injury":"Шөрмөс (hamstring)","ret":"2027 оны 1-р сар"},{"player":"Ugarte","injury":"Өвдөгний холбоосны гэмтэл (ДАШТ-д авсан)","ret":"2027 он (улирлын төгсгөлд)"}]},
+  goals: {"updated":"2026-12-28","source":"footballtransfers.com + ESPN/OneFootball (PL, 17-р тойргийн дараа, 2026-12-27), Sportradar (UCL, 6-р тойргийн дараа өөрчлөгдөөгүй)","comps":[{"key":"PL","name":"Премьер лиг","type":"league","target":"Топ 5-д багтах","cutoff":5,"of":20,"note":"Эхний 5 байр дараагийн улиралд Аваргуудын лигийн эрх авна.","table":[{"rank":1,"team":"Arsenal","p":17,"w":11,"d":5,"l":1,"pts":38},{"rank":2,"team":"Manchester City","p":17,"w":10,"d":4,"l":3,"pts":34},{"rank":3,"team":"Brighton & Hove Albion","p":17,"w":10,"d":3,"l":4,"pts":33},{"rank":4,"team":"Liverpool","p":17,"w":8,"d":6,"l":3,"pts":30},{"rank":5,"team":"Aston Villa","p":17,"w":7,"d":7,"l":3,"pts":28},{"rank":6,"team":"Leeds United","p":17,"w":7,"d":6,"l":4,"pts":27},{"rank":7,"team":"Brentford","p":17,"w":6,"d":8,"l":3,"pts":26},{"rank":8,"team":"Chelsea","p":17,"w":8,"d":2,"l":7,"pts":26},{"rank":9,"team":"Hull City","p":17,"w":6,"d":7,"l":4,"pts":25},{"rank":10,"team":"Newcastle United","p":17,"w":7,"d":4,"l":6,"pts":25},{"rank":11,"team":"Tottenham Hotspur","p":17,"w":6,"d":5,"l":6,"pts":23},{"rank":12,"team":"AFC Bournemouth","p":17,"w":6,"d":5,"l":6,"pts":23},{"rank":13,"team":"Nottingham Forest","p":17,"w":4,"d":6,"l":7,"pts":18},{"rank":14,"team":"Everton","p":17,"w":4,"d":6,"l":7,"pts":18},{"rank":15,"team":"Sunderland","p":17,"w":4,"d":5,"l":8,"pts":17},{"rank":16,"team":"Coventry City","p":17,"w":5,"d":1,"l":11,"pts":16},{"rank":17,"team":"Man United","p":17,"w":3,"d":5,"l":9,"pts":14},{"rank":18,"team":"Fulham","p":17,"w":2,"d":7,"l":8,"pts":13},{"rank":19,"team":"Crystal Palace","p":17,"w":3,"d":4,"l":10,"pts":13},{"rank":20,"team":"Ipswich Town","p":17,"w":3,"d":4,"l":10,"pts":13}]},{"key":"UCL","name":"Аваргуудын лиг","type":"league","target":"Түрүүлэх · лигийн шатанд эхний 24-т багтах","cutoff":24,"top8":8,"of":36,"note":"1–8-р байр шууд 1/8 шигшээд, 9–24-р байр плей-офф шатанд шалгарна, 25–36 хасагдана. Үлдсэн тоглолт: Bayern (г), Villarreal (з).","table":[{"rank":1,"team":"Real Madrid","p":6,"w":6,"d":0,"l":0,"pts":18},{"rank":2,"team":"Barcelona","p":6,"w":5,"d":0,"l":1,"pts":15},{"rank":3,"team":"Paris Saint-Germain","p":6,"w":4,"d":2,"l":0,"pts":14},{"rank":4,"team":"Como","p":6,"w":4,"d":1,"l":1,"pts":13},{"rank":5,"team":"Real Betis","p":6,"w":4,"d":1,"l":1,"pts":13},{"rank":6,"team":"Borussia Dortmund","p":6,"w":4,"d":1,"l":1,"pts":13},{"rank":7,"team":"Liverpool","p":6,"w":4,"d":0,"l":2,"pts":12},{"rank":8,"team":"Sporting CP","p":6,"w":3,"d":2,"l":1,"pts":11},{"rank":9,"team":"Arsenal","p":6,"w":3,"d":2,"l":1,"pts":11},{"rank":10,"team":"Aston Villa","p":6,"w":3,"d":1,"l":2,"pts":10},{"rank":11,"team":"Manchester City","p":6,"w":3,"d":1,"l":2,"pts":10},{"rank":12,"team":"Galatasaray","p":6,"w":3,"d":1,"l":2,"pts":10},{"rank":13,"team":"Inter","p":6,"w":3,"d":0,"l":3,"pts":9},{"rank":14,"team":"FC Porto","p":6,"w":3,"d":0,"l":3,"pts":9},{"rank":15,"team":"Club Brugge","p":6,"w":3,"d":0,"l":3,"pts":9},{"rank":16,"team":"Villarreal","p":6,"w":3,"d":0,"l":3,"pts":9},{"rank":17,"team":"Fenerbahçe","p":6,"w":2,"d":3,"l":1,"pts":9},{"rank":18,"team":"Bayern Munich","p":6,"w":2,"d":2,"l":2,"pts":8},{"rank":19,"team":"Atlético Madrid","p":6,"w":2,"d":2,"l":2,"pts":8},{"rank":20,"team":"Man United","p":6,"w":2,"d":2,"l":2,"pts":8},{"rank":21,"team":"Shakhtar Donetsk","p":6,"w":2,"d":1,"l":3,"pts":7},{"rank":22,"team":"LASK Linz","p":6,"w":2,"d":1,"l":3,"pts":7},{"rank":23,"team":"VfB Stuttgart","p":6,"w":2,"d":1,"l":3,"pts":7},{"rank":24,"team":"Viking","p":6,"w":2,"d":1,"l":3,"pts":7},{"rank":25,"team":"Napoli","p":6,"w":2,"d":1,"l":3,"pts":7},{"rank":26,"team":"RB Leipzig","p":6,"w":2,"d":1,"l":3,"pts":7},{"rank":27,"team":"Lille","p":6,"w":2,"d":1,"l":3,"pts":7},{"rank":28,"team":"Bodø/Glimt","p":6,"w":2,"d":1,"l":3,"pts":7},{"rank":29,"team":"AS Roma","p":6,"w":1,"d":3,"l":2,"pts":6},{"rank":30,"team":"Lens","p":6,"w":2,"d":0,"l":4,"pts":6},{"rank":31,"team":"PSV Eindhoven","p":6,"w":1,"d":2,"l":3,"pts":5},{"rank":32,"team":"Slavia Praha","p":6,"w":1,"d":1,"l":4,"pts":4},{"rank":33,"team":"AEK Athens","p":6,"w":1,"d":1,"l":4,"pts":4},{"rank":34,"team":"Feyenoord","p":6,"w":1,"d":0,"l":5,"pts":3},{"rank":35,"team":"Sabah","p":6,"w":1,"d":0,"l":5,"pts":3},{"rank":36,"team":"Slovan Bratislava","p":6,"w":0,"d":0,"l":6,"pts":0}]},{"key":"FAC","name":"FA Cup","type":"cup","target":"Түрүүлэх","status":"notstarted","stage":"3-р шат","detail":"3-р шатанд Chelsea-тэй зочлон тоглоно (Stamford Bridge, 2027 оны 1-р сарын 10)."},{"key":"EFL","name":"EFL цом","type":"cup","target":"Түрүүлэх","status":"out","stage":"3-р шат","detail":"9-р сарын 16-нд Old Trafford-д Brighton-д 2:3-аар хожигдож хасагдсан (2:0-ээр тэргүүлж байсан)."}]},
+  injuries: {"updated":"2026-12-27","source":"Sports Mole (2026-12-27)","list":[{"player":"Sesko","injury":"Шилбэний гэмтэл","ret":"2027 оны 1-р сарын сүүл"},{"player":"Yoro","injury":"Шөрмөс (hamstring)","ret":"Тодорхойгүй (удаан хугацаа)"},{"player":"Baleba","injury":"Шөрмөс (hamstring)","ret":"1-р сарын 16 (Aston Villa)"},{"player":"Ugarte","injury":"Өвдөгний холбоосны гэмтэл","ret":"Тодорхойгүй"}]},
   fixtures: [
-    { date: "2026-12-27T16:30:00Z", comp: "PL", opponent: "Nottingham Forest", venue: "H", winProb: { mu: 42, draw: 26, opp: 32 } },
-    { date: "2026-12-30T19:30:00Z", comp: "PL", opponent: "Sunderland", venue: "H", winProb: { mu: 58, draw: 23, opp: 19 } },
-    { date: "2027-01-02T12:30:00Z", comp: "PL", opponent: "Brighton & Hove Albion", venue: "A", winProb: { mu: 16, draw: 21, opp: 63 } },
-    { date: "2027-01-07T20:00:00Z", comp: "PL", opponent: "Newcastle United", venue: "H", winProb: { mu: 41, draw: 24, opp: 35 } },
-    { date: "2027-01-10T16:30:00Z", comp: "FAC", opponent: "Chelsea", venue: "A" },
-    { date: "2027-01-16T17:30:00Z", comp: "PL", opponent: "Aston Villa", venue: "A", winProb: { mu: 27, draw: 24, opp: 49 } },
+    { date: "2026-12-30T19:30:00Z", comp: "PL", opponent: "Sunderland", venue: "H", winProb: { mu: 56, draw: 24, opp: 21 } },
+    { date: "2027-01-02T12:30:00Z", comp: "PL", opponent: "Brighton & Hove Albion", venue: "A", winProb: { mu: 14, draw: 20, opp: 66 } },
+    { date: "2027-01-07T20:00:00Z", comp: "PL", opponent: "Newcastle United", venue: "H", winProb: { mu: 41, draw: 25, opp: 34 } },
+    { date: "2027-01-10T16:30:00Z", comp: "FAC", opponent: "Chelsea", venue: "A", winProb: { mu: 24, draw: 22, opp: 54 } },
+    { date: "2027-01-16T17:30:00Z", comp: "PL", opponent: "Aston Villa", venue: "A", winProb: { mu: 25, draw: 23, opp: 51 } },
     { date: "2027-01-20T20:00:00Z", comp: "UCL", opponent: "Bayern Munich", venue: "H", winProb: { mu: 34, draw: 23, opp: 44 } },
-    { date: "2027-01-24T16:30:00Z", comp: "PL", opponent: "Liverpool", venue: "H" },
+    { date: "2027-01-24T16:30:00Z", comp: "PL", opponent: "Liverpool", venue: "H", winProb: { mu: 33, draw: 23, opp: 44 } },
     { date: "2027-01-27T20:00:00Z", comp: "UCL", opponent: "Villarreal", venue: "A", winProb: { mu: 33, draw: 23, opp: 44 } },
     { date: "2027-02-01T20:00:00Z", comp: "PL", opponent: "Brentford", venue: "A" },
     { date: "2027-02-06T15:00:00Z", comp: "PL", opponent: "Chelsea", venue: "H" },
